@@ -1,0 +1,8 @@
+stockfish
+chess
+pyautogui
+keyboard
+beautifulsoup4
+lxml
+Pillow
+requests
